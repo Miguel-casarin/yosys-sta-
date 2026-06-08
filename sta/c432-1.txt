@@ -1,0 +1,293 @@
+OpenSTA 2.7.0 e872c55bfe Copyright (c) 2025, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Combinational          3.78e-05   3.01e-05   3.14e-06   7.10e-05 100.0%
+Clock                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  3.78e-05   3.01e-05   3.14e-06   7.10e-05 100.0%
+                          53.2%      42.4%       4.4%
+Warning: t.tcl line 1, report_checks -group_count is deprecated. Use -group_path_count instead.
+Startpoint: N56 (input port clocked by virt_clk)
+Endpoint: N431 (output port clocked by virt_clk)
+Path Group: virt_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock virt_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.00333    0.00333 v N56 (in)
+   0.01081    0.01414 ^ _127_/ZN (INV_X1)
+   0.00744    0.02158 v _128_/ZN (NOR2_X1)
+   0.11178    0.13336 ^ _129_/ZN (NOR4_X1)
+   0.05605    0.18941 v _132_/ZN (NAND3_X2)
+   0.03533    0.22474 ^ _151_/ZN (NAND2_X1)
+   0.02207    0.24681 v _152_/ZN (NAND3_X1)
+   0.03768    0.28450 v _159_/ZN (AND4_X2)
+   0.02680    0.31129 ^ _164_/ZN (NAND4_X4)
+   0.01900    0.33030 v _194_/ZN (NAND2_X1)
+   0.02721    0.35751 ^ _195_/ZN (NAND4_X1)
+   0.03136    0.38887 v _196_/ZN (NAND4_X1)
+   0.11247    0.50134 v _197_/ZN (OR4_X2)
+   0.03213    0.53347 v _198_/Z (BUF_X4)
+   0.04156    0.57503 v _210_/ZN (OR2_X4)
+   0.02847    0.60349 ^ _211_/ZN (NAND4_X1)
+   0.01354    0.61704 v _219_/ZN (NOR3_X1)
+   0.10469    0.72172 v _220_/ZN (OR4_X2)
+   0.00000    0.72172 v N431 (out)
+              0.72172   data arrival time
+
+   1.10000    1.10000   clock virt_clk (rise edge)
+   0.00000    1.10000   clock network delay (ideal)
+   0.00000    1.10000   clock reconvergence pessimism
+  -1.00000    0.10000   output external delay
+              0.10000   data required time
+---------------------------------------------------------------
+              0.10000   data required time
+             -0.72172   data arrival time
+---------------------------------------------------------------
+             -0.62172   slack (VIOLATED)
+
+
+Startpoint: N56 (input port clocked by virt_clk)
+Endpoint: N432 (output port clocked by virt_clk)
+Path Group: virt_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock virt_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.00333    0.00333 v N56 (in)
+   0.01081    0.01414 ^ _127_/ZN (INV_X1)
+   0.00744    0.02158 v _128_/ZN (NOR2_X1)
+   0.11178    0.13336 ^ _129_/ZN (NOR4_X1)
+   0.05605    0.18941 v _132_/ZN (NAND3_X2)
+   0.03533    0.22474 ^ _151_/ZN (NAND2_X1)
+   0.02207    0.24681 v _152_/ZN (NAND3_X1)
+   0.03768    0.28450 v _159_/ZN (AND4_X2)
+   0.02680    0.31129 ^ _164_/ZN (NAND4_X4)
+   0.01900    0.33030 v _194_/ZN (NAND2_X1)
+   0.02721    0.35751 ^ _195_/ZN (NAND4_X1)
+   0.03136    0.38887 v _196_/ZN (NAND4_X1)
+   0.11247    0.50134 v _197_/ZN (OR4_X2)
+   0.03213    0.53347 v _198_/Z (BUF_X4)
+   0.01382    0.54729 ^ _206_/ZN (NAND2_X1)
+   0.07113    0.61842 ^ _207_/ZN (AND4_X1)
+   0.01258    0.63100 v _214_/ZN (NOR3_X1)
+   0.07408    0.70508 v _217_/ZN (OR3_X1)
+   0.00000    0.70508 v N432 (out)
+              0.70508   data arrival time
+
+   1.10000    1.10000   clock virt_clk (rise edge)
+   0.00000    1.10000   clock network delay (ideal)
+   0.00000    1.10000   clock reconvergence pessimism
+  -1.00000    0.10000   output external delay
+              0.10000   data required time
+---------------------------------------------------------------
+              0.10000   data required time
+             -0.70508   data arrival time
+---------------------------------------------------------------
+             -0.60508   slack (VIOLATED)
+
+
+Startpoint: N56 (input port clocked by virt_clk)
+Endpoint: N421 (output port clocked by virt_clk)
+Path Group: virt_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock virt_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.00333    0.00333 v N56 (in)
+   0.01081    0.01414 ^ _127_/ZN (INV_X1)
+   0.00744    0.02158 v _128_/ZN (NOR2_X1)
+   0.11178    0.13336 ^ _129_/ZN (NOR4_X1)
+   0.05605    0.18941 v _132_/ZN (NAND3_X2)
+   0.03533    0.22474 ^ _151_/ZN (NAND2_X1)
+   0.02207    0.24681 v _152_/ZN (NAND3_X1)
+   0.03768    0.28450 v _159_/ZN (AND4_X2)
+   0.02680    0.31129 ^ _164_/ZN (NAND4_X4)
+   0.01900    0.33030 v _194_/ZN (NAND2_X1)
+   0.02721    0.35751 ^ _195_/ZN (NAND4_X1)
+   0.03136    0.38887 v _196_/ZN (NAND4_X1)
+   0.11247    0.50134 v _197_/ZN (OR4_X2)
+   0.03213    0.53347 v _198_/Z (BUF_X4)
+   0.01382    0.54729 ^ _206_/ZN (NAND2_X1)
+   0.07113    0.61842 ^ _207_/ZN (AND4_X1)
+   0.03128    0.64970 ^ _221_/ZN (OR3_X1)
+   0.01107    0.66077 v _226_/ZN (NOR4_X1)
+   0.02058    0.68134 ^ _230_/ZN (NOR2_X1)
+   0.00000    0.68134 ^ N421 (out)
+              0.68134   data arrival time
+
+   1.10000    1.10000   clock virt_clk (rise edge)
+   0.00000    1.10000   clock network delay (ideal)
+   0.00000    1.10000   clock reconvergence pessimism
+  -1.00000    0.10000   output external delay
+              0.10000   data required time
+---------------------------------------------------------------
+              0.10000   data required time
+             -0.68134   data arrival time
+---------------------------------------------------------------
+             -0.58134   slack (VIOLATED)
+
+
+Startpoint: N56 (input port clocked by virt_clk)
+Endpoint: N430 (output port clocked by virt_clk)
+Path Group: virt_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock virt_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.00333    0.00333 v N56 (in)
+   0.01081    0.01414 ^ _127_/ZN (INV_X1)
+   0.00744    0.02158 v _128_/ZN (NOR2_X1)
+   0.11178    0.13336 ^ _129_/ZN (NOR4_X1)
+   0.05605    0.18941 v _132_/ZN (NAND3_X2)
+   0.03533    0.22474 ^ _151_/ZN (NAND2_X1)
+   0.02207    0.24681 v _152_/ZN (NAND3_X1)
+   0.03768    0.28450 v _159_/ZN (AND4_X2)
+   0.02680    0.31129 ^ _164_/ZN (NAND4_X4)
+   0.01900    0.33030 v _194_/ZN (NAND2_X1)
+   0.02721    0.35751 ^ _195_/ZN (NAND4_X1)
+   0.03136    0.38887 v _196_/ZN (NAND4_X1)
+   0.11247    0.50134 v _197_/ZN (OR4_X2)
+   0.03213    0.53347 v _198_/Z (BUF_X4)
+   0.01382    0.54729 ^ _206_/ZN (NAND2_X1)
+   0.07113    0.61842 ^ _207_/ZN (AND4_X1)
+   0.03128    0.64970 ^ _221_/ZN (OR3_X1)
+   0.00000    0.64970 ^ N430 (out)
+              0.64970   data arrival time
+
+   1.10000    1.10000   clock virt_clk (rise edge)
+   0.00000    1.10000   clock network delay (ideal)
+   0.00000    1.10000   clock reconvergence pessimism
+  -1.00000    0.10000   output external delay
+              0.10000   data required time
+---------------------------------------------------------------
+              0.10000   data required time
+             -0.64970   data arrival time
+---------------------------------------------------------------
+             -0.54970   slack (VIOLATED)
+
+
+Startpoint: N56 (input port clocked by virt_clk)
+Endpoint: N370 (output port clocked by virt_clk)
+Path Group: virt_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock virt_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.00333    0.00333 v N56 (in)
+   0.01081    0.01414 ^ _127_/ZN (INV_X1)
+   0.00744    0.02158 v _128_/ZN (NOR2_X1)
+   0.11178    0.13336 ^ _129_/ZN (NOR4_X1)
+   0.05605    0.18941 v _132_/ZN (NAND3_X2)
+   0.03533    0.22474 ^ _151_/ZN (NAND2_X1)
+   0.02207    0.24681 v _152_/ZN (NAND3_X1)
+   0.03768    0.28450 v _159_/ZN (AND4_X2)
+   0.02680    0.31129 ^ _164_/ZN (NAND4_X4)
+   0.01900    0.33030 v _194_/ZN (NAND2_X1)
+   0.02721    0.35751 ^ _195_/ZN (NAND4_X1)
+   0.03136    0.38887 v _196_/ZN (NAND4_X1)
+   0.11247    0.50134 v _197_/ZN (OR4_X2)
+   0.03213    0.53347 v _198_/Z (BUF_X4)
+   0.00000    0.53347 v N370 (out)
+              0.53347   data arrival time
+
+   1.10000    1.10000   clock virt_clk (rise edge)
+   0.00000    1.10000   clock network delay (ideal)
+   0.00000    1.10000   clock reconvergence pessimism
+  -1.00000    0.10000   output external delay
+              0.10000   data required time
+---------------------------------------------------------------
+              0.10000   data required time
+             -0.53347   data arrival time
+---------------------------------------------------------------
+             -0.43347   slack (VIOLATED)
+
+
+Startpoint: N56 (input port clocked by virt_clk)
+Endpoint: N329 (output port clocked by virt_clk)
+Path Group: virt_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock virt_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.00333    0.00333 v N56 (in)
+   0.01081    0.01414 ^ _127_/ZN (INV_X1)
+   0.00744    0.02158 v _128_/ZN (NOR2_X1)
+   0.11178    0.13336 ^ _129_/ZN (NOR4_X1)
+   0.05605    0.18941 v _132_/ZN (NAND3_X2)
+   0.03533    0.22474 ^ _151_/ZN (NAND2_X1)
+   0.02207    0.24681 v _152_/ZN (NAND3_X1)
+   0.03768    0.28450 v _159_/ZN (AND4_X2)
+   0.02680    0.31129 ^ _164_/ZN (NAND4_X4)
+   0.00000    0.31129 ^ N329 (out)
+              0.31129   data arrival time
+
+   1.10000    1.10000   clock virt_clk (rise edge)
+   0.00000    1.10000   clock network delay (ideal)
+   0.00000    1.10000   clock reconvergence pessimism
+  -1.00000    0.10000   output external delay
+              0.10000   data required time
+---------------------------------------------------------------
+              0.10000   data required time
+             -0.31129   data arrival time
+---------------------------------------------------------------
+             -0.21129   slack (VIOLATED)
+
+
+Startpoint: N56 (input port clocked by virt_clk)
+Endpoint: N223 (output port clocked by virt_clk)
+Path Group: virt_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock virt_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 v input external delay
+   0.00333    0.00333 v N56 (in)
+   0.01081    0.01414 ^ _127_/ZN (INV_X1)
+   0.00744    0.02158 v _128_/ZN (NOR2_X1)
+   0.11178    0.13336 ^ _129_/ZN (NOR4_X1)
+   0.05605    0.18941 v _132_/ZN (NAND3_X2)
+   0.00000    0.18941 v N223 (out)
+              0.18941   data arrival time
+
+   1.10000    1.10000   clock virt_clk (rise edge)
+   0.00000    1.10000   clock network delay (ideal)
+   0.00000    1.10000   clock reconvergence pessimism
+  -1.00000    0.10000   output external delay
+              0.10000   data required time
+---------------------------------------------------------------
+              0.10000   data required time
+             -0.18941   data arrival time
+---------------------------------------------------------------
+             -0.08941   slack (VIOLATED)
+
+
