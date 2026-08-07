@@ -1,0 +1,211 @@
+// Automatically generated from BENCH
+
+module b08_C(
+    O_REG_0__SCAN_IN,
+    START,
+    I_7_,
+    I_6_,
+    I_5_,
+    I_4_,
+    I_3_,
+    I_2_,
+    I_1_,
+    I_0_,
+    STATO_REG_1__SCAN_IN,
+    STATO_REG_0__SCAN_IN,
+    MAR_REG_2__SCAN_IN,
+    MAR_REG_1__SCAN_IN,
+    MAR_REG_0__SCAN_IN,
+    IN_R_REG_7__SCAN_IN,
+    IN_R_REG_6__SCAN_IN,
+    IN_R_REG_5__SCAN_IN,
+    IN_R_REG_4__SCAN_IN,
+    IN_R_REG_3__SCAN_IN,
+    IN_R_REG_2__SCAN_IN,
+    IN_R_REG_1__SCAN_IN,
+    IN_R_REG_0__SCAN_IN,
+    OUT_R_REG_3__SCAN_IN,
+    OUT_R_REG_2__SCAN_IN,
+    OUT_R_REG_1__SCAN_IN,
+    OUT_R_REG_0__SCAN_IN,
+    O_REG_3__SCAN_IN,
+    O_REG_2__SCAN_IN,
+    O_REG_1__SCAN_IN,
+    U189,
+    U188,
+    U187,
+    U206,
+    U207,
+    U208,
+    U209,
+    U210,
+    U211,
+    U212,
+    U213,
+    U214,
+    U215,
+    U186,
+    U185,
+    U184,
+    U183,
+    U216,
+    U217,
+    U218,
+    U219
+);
+
+input O_REG_0__SCAN_IN, START, I_7_, I_6_, I_5_, I_4_, I_3_, I_2_, I_1_, I_0_, STATO_REG_1__SCAN_IN, STATO_REG_0__SCAN_IN, MAR_REG_2__SCAN_IN, MAR_REG_1__SCAN_IN, MAR_REG_0__SCAN_IN, IN_R_REG_7__SCAN_IN, IN_R_REG_6__SCAN_IN, IN_R_REG_5__SCAN_IN, IN_R_REG_4__SCAN_IN, IN_R_REG_3__SCAN_IN, IN_R_REG_2__SCAN_IN, IN_R_REG_1__SCAN_IN, IN_R_REG_0__SCAN_IN, OUT_R_REG_3__SCAN_IN, OUT_R_REG_2__SCAN_IN, OUT_R_REG_1__SCAN_IN, OUT_R_REG_0__SCAN_IN, O_REG_3__SCAN_IN, O_REG_2__SCAN_IN, O_REG_1__SCAN_IN;
+output  U189, U188, U187, U206, U207, U208, U209, U210, U211, U212, U213, U214, U215, U186, U185, U184, U183, U216, U217, U218, U219;
+wire U176, U177, U178, U179, U180, U181, U182, U190, U191, U192, U193, U194, U195, U196, U197, U198, U199, U200, U201, U202, U203, U204, U205, U220, U221, U222, U223, U224, U225, U226, U227, U228, U229, U230, U231, U232, U233, U234, U235, U236, U237, U238, U239, U240, U241, U242, U243, U244, U245, U246, U247, U248, U249, U250, U251, U252, U253, U254, U255, U256, U257, U258, U259, U260, U261, U262, U263, U264, U265, U266, U267, U268, U269, U270, U271, U272, U273, U274, U275, U276, U277, U278, U279, U280, U281, U282, U283, U284, U285, U286, U287, U288, U289, U290, U291, U292, U293, U294, U295, U296, U297, U298, U299, U300, U301, U302, U303, U304, U305, U306, U307, U308, U309, U310, U311, U312, U313, U314, U315, U316, U317, U318, U319, U320, U321, U322, U323, U324;
+
+and and_0(U176, U272, STATO_REG_1__SCAN_IN);
+and and_1(U177, STATO_REG_1__SCAN_IN, STATO_REG_0__SCAN_IN);
+and and_2(U178, MAR_REG_1__SCAN_IN, MAR_REG_0__SCAN_IN);
+and and_3(U179, U195, U251);
+and and_4(U180, U252, U249);
+and and_5(U181, U248, U250);
+and and_6(U182, U179, U254);
+nand nand_7(U183, U232, U281);
+nand nand_8(U184, U279, U232, U280);
+nand nand_9(U185, U277, U276);
+nand nand_10(U186, U274, U232, U275);
+nand nand_11(U187, U244, U243);
+nand nand_12(U188, U204, U240);
+nand nand_13(U189, U223, U204, U237);
+not not_14(U190, STATO_REG_1__SCAN_IN);
+not not_15(U191, STATO_REG_0__SCAN_IN);
+not not_16(U192, MAR_REG_1__SCAN_IN);
+not not_17(U193, MAR_REG_0__SCAN_IN);
+not not_18(U194, MAR_REG_2__SCAN_IN);
+nand nand_19(U195, U178, MAR_REG_2__SCAN_IN);
+not not_20(U196, START);
+nand nand_21(U197, U238, STATO_REG_0__SCAN_IN);
+nand nand_22(U198, U178, U194);
+nand nand_23(U199, U179, U250);
+nand nand_24(U200, U181, U198);
+nand nand_25(U201, U253, U195);
+nand nand_26(U202, U251, U254);
+nand nand_27(U203, U179, U249, U253);
+nand nand_28(U204, U191, STATO_REG_1__SCAN_IN);
+nand nand_29(U205, U235, U196);
+nand nand_30(U206, U284, U283);
+nand nand_31(U207, U286, U285);
+nand nand_32(U208, U288, U287);
+nand nand_33(U209, U290, U289);
+nand nand_34(U210, U292, U291);
+nand nand_35(U211, U294, U293);
+nand nand_36(U212, U296, U295);
+nand nand_37(U213, U298, U297);
+nand nand_38(U214, U300, U299);
+nand nand_39(U215, U302, U301);
+nand nand_40(U216, U318, U317);
+nand nand_41(U217, U320, U319);
+nand nand_42(U218, U322, U321);
+nand nand_43(U219, U324, U323);
+and and_44(U220, U233, U270, U221, U269, U266);
+and and_45(U221, U306, U305, U304, U303);
+not not_46(U222, IN_R_REG_7__SCAN_IN);
+nand nand_47(U223, U190, STATO_REG_0__SCAN_IN);
+not not_48(U224, IN_R_REG_6__SCAN_IN);
+not not_49(U225, IN_R_REG_5__SCAN_IN);
+not not_50(U226, IN_R_REG_4__SCAN_IN);
+not not_51(U227, IN_R_REG_3__SCAN_IN);
+not not_52(U228, IN_R_REG_2__SCAN_IN);
+not not_53(U229, IN_R_REG_1__SCAN_IN);
+not not_54(U230, IN_R_REG_0__SCAN_IN);
+nand nand_55(U231, U236, STATO_REG_1__SCAN_IN, STATO_REG_0__SCAN_IN);
+nand nand_56(U232, U176, U202);
+not not_57(U233, U204);
+not not_58(U234, U223);
+not not_59(U235, U195);
+not not_60(U236, U205);
+nand nand_61(U237, U205, STATO_REG_0__SCAN_IN);
+nand nand_62(U238, U235, STATO_REG_1__SCAN_IN);
+not not_63(U239, U197);
+nand nand_64(U240, START, U197);
+not not_65(U241, U198);
+nand nand_66(U242, U239, U190);
+nand nand_67(U243, U242, MAR_REG_2__SCAN_IN);
+nand nand_68(U244, U177, U241);
+nand nand_69(U245, U193, STATO_REG_1__SCAN_IN);
+nand nand_70(U246, U239, U245);
+or or_71(U247, MAR_REG_2__SCAN_IN, MAR_REG_1__SCAN_IN, MAR_REG_0__SCAN_IN);
+nand nand_72(U248, U192, MAR_REG_2__SCAN_IN, MAR_REG_0__SCAN_IN);
+nand nand_73(U249, U194, U192, MAR_REG_0__SCAN_IN);
+nand nand_74(U250, U192, U193, MAR_REG_2__SCAN_IN);
+nand nand_75(U251, U194, U193, MAR_REG_1__SCAN_IN);
+not not_76(U252, U199);
+not not_77(U253, U200);
+nand nand_78(U254, U193, MAR_REG_2__SCAN_IN, MAR_REG_1__SCAN_IN);
+not not_79(U255, U202);
+nand nand_80(U256, U253, U247);
+nand nand_81(U257, U180, U198);
+nand nand_82(U258, U314, U313, U254);
+not not_83(U259, U203);
+nand nand_84(U260, U182, U181);
+nand nand_85(U261, U249, U247, U316, U315);
+not not_86(U262, U201);
+nand nand_87(U263, U180, U254);
+nand nand_88(U264, U312, U311, U247);
+nand nand_89(U265, U262, U254);
+nand nand_90(U266, U308, U307, U247);
+nand nand_91(U267, U262, U249);
+nand nand_92(U268, U182, U198);
+nand nand_93(U269, U310, U309, U247);
+nand nand_94(U270, U179, U248, U198, U227);
+nand nand_95(U271, U261, U258, U264, U220);
+nand nand_96(U272, U223, U271);
+nand nand_97(U273, U190, U272);
+nand nand_98(U274, U176, U256);
+nand nand_99(U275, U273, OUT_R_REG_3__SCAN_IN);
+nand nand_100(U276, U176, U199);
+nand nand_101(U277, U273, OUT_R_REG_2__SCAN_IN);
+nand nand_102(U278, U250, U249, U247, U198);
+nand nand_103(U279, U176, U278);
+nand nand_104(U280, U273, OUT_R_REG_1__SCAN_IN);
+nand nand_105(U281, U273, OUT_R_REG_0__SCAN_IN);
+not not_106(U282, U231);
+nand nand_107(U283, U246, MAR_REG_1__SCAN_IN);
+nand nand_108(U284, U177, U192, MAR_REG_0__SCAN_IN);
+nand nand_109(U285, U177, U193);
+nand nand_110(U286, U197, MAR_REG_0__SCAN_IN);
+nand nand_111(U287, U223, IN_R_REG_7__SCAN_IN);
+nand nand_112(U288, I_7_, U234);
+nand nand_113(U289, U223, IN_R_REG_6__SCAN_IN);
+nand nand_114(U290, I_6_, U234);
+nand nand_115(U291, U223, IN_R_REG_5__SCAN_IN);
+nand nand_116(U292, I_5_, U234);
+nand nand_117(U293, U223, IN_R_REG_4__SCAN_IN);
+nand nand_118(U294, I_4_, U234);
+nand nand_119(U295, U223, IN_R_REG_3__SCAN_IN);
+nand nand_120(U296, I_3_, U234);
+nand nand_121(U297, U223, IN_R_REG_2__SCAN_IN);
+nand nand_122(U298, I_2_, U234);
+nand nand_123(U299, U223, IN_R_REG_1__SCAN_IN);
+nand nand_124(U300, I_1_, U234);
+nand nand_125(U301, U223, IN_R_REG_0__SCAN_IN);
+nand nand_126(U302, I_0_, U234);
+nand nand_127(U303, U248, U247, U180, U222);
+nand nand_128(U304, U255, U253, IN_R_REG_7__SCAN_IN);
+nand nand_129(U305, U182, U253, U225);
+nand nand_130(U306, U259, U247, IN_R_REG_5__SCAN_IN);
+nand nand_131(U307, U203, U229);
+nand nand_132(U308, U265, IN_R_REG_1__SCAN_IN);
+nand nand_133(U309, U267, IN_R_REG_0__SCAN_IN);
+nand nand_134(U310, U268, U230);
+nand nand_135(U311, U201, IN_R_REG_2__SCAN_IN);
+nand nand_136(U312, U263, U228);
+nand nand_137(U313, U256, IN_R_REG_6__SCAN_IN);
+nand nand_138(U314, U257, U224);
+nand nand_139(U315, U200, IN_R_REG_4__SCAN_IN);
+nand nand_140(U316, U260, U226);
+nand nand_141(U317, U231, O_REG_3__SCAN_IN);
+nand nand_142(U318, U282, OUT_R_REG_3__SCAN_IN);
+nand nand_143(U319, U231, O_REG_2__SCAN_IN);
+nand nand_144(U320, U282, OUT_R_REG_2__SCAN_IN);
+nand nand_145(U321, U231, O_REG_1__SCAN_IN);
+nand nand_146(U322, U282, OUT_R_REG_1__SCAN_IN);
+nand nand_147(U323, U231, O_REG_0__SCAN_IN);
+nand nand_148(U324, U282, OUT_R_REG_0__SCAN_IN);
+
+endmodule

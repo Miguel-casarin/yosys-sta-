@@ -1,0 +1,69 @@
+// Automatically generated from BENCH
+
+module b06_C(
+    EQL,
+    ACKOUT_REG_SCAN_IN,
+    CONT_EQL,
+    STATE_REG_2__SCAN_IN,
+    STATE_REG_1__SCAN_IN,
+    STATE_REG_0__SCAN_IN,
+    CC_MUX_REG_2__SCAN_IN,
+    CC_MUX_REG_1__SCAN_IN,
+    USCITE_REG_2__SCAN_IN,
+    USCITE_REG_1__SCAN_IN,
+    ENABLE_COUNT_REG_SCAN_IN,
+    U57,
+    U56,
+    U55,
+    U59,
+    U58,
+    U61,
+    U60,
+    U62
+);
+
+input EQL, ACKOUT_REG_SCAN_IN, CONT_EQL, STATE_REG_2__SCAN_IN, STATE_REG_1__SCAN_IN, STATE_REG_0__SCAN_IN, CC_MUX_REG_2__SCAN_IN, CC_MUX_REG_1__SCAN_IN, USCITE_REG_2__SCAN_IN, USCITE_REG_1__SCAN_IN, ENABLE_COUNT_REG_SCAN_IN;
+output   U57, U56, U55, U59, U58, U61, U60, U62;
+wire U54, U63, U64, U65, U66, U67, U68, U69, U70, U71, U72, U73, U74, U75, U76, U77, U78, U79, U80, U81, U82, U83, U84, U85, U86, U87, U88, U89, U90, U91, U92;
+
+and and_0(U54, U90, U89);
+nand nand_1(U55, U54, U78);
+nand nand_2(U56, U82, U81, U72, U66);
+nand nand_3(U57, U80, U79);
+nand nand_4(U58, U88, U69, U92, U91);
+nand nand_5(U59, U86, U70, U85);
+nand nand_6(U60, EQL, U76, U54);
+nand nand_7(U61, U72, U75);
+nand nand_8(U62, U84, U83);
+and and_9(U63, STATE_REG_2__SCAN_IN, STATE_REG_1__SCAN_IN, STATE_REG_0__SCAN_IN);
+not not_10(U64, STATE_REG_1__SCAN_IN);
+not not_11(U65, EQL);
+nand nand_12(U66, EQL, STATE_REG_1__SCAN_IN);
+not not_13(U67, STATE_REG_2__SCAN_IN);
+not not_14(U68, STATE_REG_0__SCAN_IN);
+or or_15(U69, STATE_REG_2__SCAN_IN, STATE_REG_0__SCAN_IN);
+nand nand_16(U70, U64, U67, STATE_REG_0__SCAN_IN);
+not not_17(U71, U66);
+nand nand_18(U72, U68, U64, U65, STATE_REG_2__SCAN_IN);
+not not_19(U73, U69);
+not not_20(U74, U70);
+nand nand_21(U75, U71, STATE_REG_2__SCAN_IN);
+nand nand_22(U76, STATE_REG_2__SCAN_IN, STATE_REG_1__SCAN_IN);
+or or_23(U77, STATE_REG_1__SCAN_IN, STATE_REG_0__SCAN_IN);
+nand nand_24(U78, U65, U77);
+nand nand_25(U79, U74, U65);
+nand nand_26(U80, U78, STATE_REG_2__SCAN_IN);
+nand nand_27(U81, EQL, U67, STATE_REG_0__SCAN_IN);
+nand nand_28(U82, U73, STATE_REG_1__SCAN_IN);
+nand nand_29(U83, U65, U73, STATE_REG_1__SCAN_IN);
+or or_30(U84, CONT_EQL, U63);
+nand nand_31(U85, U71, U68);
+nand nand_32(U86, U78, STATE_REG_2__SCAN_IN);
+nand nand_33(U87, EQL, U68);
+nand nand_34(U88, STATE_REG_2__SCAN_IN, STATE_REG_0__SCAN_IN);
+nand nand_35(U89, U73, U64);
+nand nand_36(U90, STATE_REG_1__SCAN_IN, STATE_REG_0__SCAN_IN);
+nand nand_37(U91, EQL, U64);
+nand nand_38(U92, U87, STATE_REG_1__SCAN_IN);
+
+endmodule

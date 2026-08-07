@@ -72,6 +72,6 @@ def run_single(file_tcl, circuit_process, dir_circuits, dir_to_save):
 
 dir_circuits = "./circuits"
 save_dir = "./sta"
-circuit = "c432-1.v"
+circuit = "c17-1000000.v"
 
 run_single("t.tcl", circuit, dir_circuits, save_dir)
